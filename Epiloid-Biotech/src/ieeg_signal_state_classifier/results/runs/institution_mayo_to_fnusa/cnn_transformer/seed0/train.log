@@ -1,0 +1,21 @@
+=== institution_mayo_to_fnusa | cnn_transformer | seed 0 | device cuda
+train=89,661  val=23,599 (patients [2, 3, 14, 17])  test=179,629
+  epoch  1  train loss 0.394  val loss 0.863  (54s)  <- best so far
+  epoch  2  train loss 0.258  val loss 0.953  (56s)
+  epoch  3  train loss 0.220  val loss 1.028  (59s)
+  epoch  4  train loss 0.198  val loss 0.912  (61s)
+  epoch  5  train loss 0.183  val loss 1.085  (60s)
+  epoch  6  train loss 0.172  val loss 1.045  (61s)
+  epoch  7  train loss 0.163  val loss 1.140  (59s)
+  epoch  8  train loss 0.156  val loss 1.334  (61s)
+  epoch  9  train loss 0.147  val loss 1.433  (62s)
+  epoch 10  train loss 0.141  val loss 1.333  (60s)
+  TEST (epoch 1 chosen on validation): kappa=0.424  mean AUROC=0.859  mean AUPRC=0.755
+class            AUROC  AUPRC  chance     F1
+artifact         0.831  0.623   0.181  0.487
+pathological     0.907  0.846   0.292  0.775
+physiological    0.838  0.797   0.526  0.554
+confusion matrix (rows = true, cols = predicted):
+    25168    2241    5190
+     4888   43554    4028
+    40706   14134   39720

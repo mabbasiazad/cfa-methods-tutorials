@@ -1,0 +1,18 @@
+# Large data files are downloaded by the notebooks; do not commit them
+*.h5ad
+
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model files and tables written by the tutorials
+outputs/scvi_model/
+outputs/*.csv
+
+# iEEG datasets (downloaded separately; see tutorials/iEEG)
+data/
+
+# Python cache
+__pycache__/
